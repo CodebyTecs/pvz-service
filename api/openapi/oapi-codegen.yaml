@@ -1,0 +1,6 @@
+package: openapi
+output: internal/transport/http/openapi.gen.go
+generate:
+  models: true
+  chi-server: true
+  embedded-spec: true
